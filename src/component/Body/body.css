@@ -1,0 +1,30 @@
+.items{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+
+}
+
+
+.biriyani{
+    height: 150px;
+    width: 150px;
+    border-radius: 30px;
+}
+.row-biryani{
+    display: flex;
+    flex-direction: column;
+    text-align: 20%;
+}
+.name{
+    text-align: center;
+}
+.second-name{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+}
+    
+
